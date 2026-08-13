@@ -1,0 +1,28 @@
+Sneha Reddy
+Email: sneha.reddy@email.com
+Phone: +91-54321-09876
+Location: Hyderabad, India
+
+SUMMARY
+Data enthusiast with 2 years of experience as a Data Analyst. Looking to grow into a Data Scientist role. Proficient in Python, SQL, and data manipulation.
+
+SKILLS
+- Python, SQL, Excel
+- Pandas, NumPy
+- Basic Machine Learning (Linear Regression, Logistic Regression)
+- Data Visualization (Matplotlib, Seaborn)
+
+EXPERIENCE
+Data Analyst | Infosys, Hyderabad, India | Jul 2022 - Present
+- Cleaned and preprocessed large datasets using Pandas and NumPy.
+- Created data analysis dashboards and reports for the operations team.
+- Built a basic machine learning classification model to identify data entry errors.
+- Managed SQL databases and wrote queries for daily reporting.
+
+EDUCATION
+B.Tech in Electronics and Communication Engineering
+JNTU Hyderabad (2018 - 2022)
+
+PROJECTS
+- Data Analysis Dashboard: An interactive dashboard built with Python to visualize sales metrics.
+- Basic ML Classification: A logistic regression model on a sample dataset to classify product categories.

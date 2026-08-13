@@ -1,0 +1,40 @@
+TechNova Solutions is a leading AI-driven enterprise software company focused on empowering businesses with intelligent automation and advanced analytics. We build state-of-the-art machine learning products that scale to millions of users, driving operational efficiency and strategic growth for global Fortune 500 clients.
+
+Role: Senior Data Scientist
+Location: Bangalore, India (Hybrid)
+Experience: 3-6 years
+
+Responsibilities:
+- Design, develop, and deploy scalable machine learning models and deep learning architectures to solve complex business problems.
+- Build robust data pipelines for data extraction, cleaning, and preprocessing from varied data sources.
+- Collaborate with cross-functional teams including product managers, software engineers, and business stakeholders to define project requirements and deliverables.
+- Evaluate and optimize model performance, ensuring high accuracy, scalability, and robustness in production environments.
+- Mentor junior data scientists and contribute to the team's technical growth and best practices.
+- Stay updated with the latest advancements in AI/ML and proactively suggest new methodologies to improve existing systems.
+- Deploy and monitor models using modern MLOps practices, ensuring seamless integration with existing software products.
+
+Required Skills:
+- Python, SQL
+- Machine Learning, Deep Learning
+- TensorFlow or PyTorch
+- Pandas, NumPy, Scikit-learn
+- AWS or Azure
+- Docker, Git
+
+Preferred Skills:
+- Kubernetes, MLOps
+- NLP, Computer Vision
+- Apache Spark
+- Tableau / Power BI
+
+Education:
+- B.Tech/M.Tech/MSc in Computer Science, Data Science, Mathematics, Statistics, or a related quantitative field.
+
+Certifications (Preferred):
+- AWS Certified Machine Learning Specialty
+- Google Cloud Professional Machine Learning Engineer
+
+Soft Skills:
+- Excellent communication and presentation skills.
+- Strong teamwork and collaborative mindset.
+- Analytical thinking and proactive problem-solving abilities.

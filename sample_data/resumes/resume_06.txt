@@ -1,0 +1,29 @@
+Arjun Nair
+Email: arjun.nair@email.com
+Phone: +91-43210-98765
+Location: Chennai, India
+
+OBJECTIVE
+Systems Engineer with a strong foundation in backend development, seeking opportunities in data engineering and data science to leverage my programming skills.
+
+SKILLS
+- C++, Python
+- Linux, Shell Scripting
+- SQL
+- Git
+- Basic Data Analysis
+
+EXPERIENCE
+Systems Engineer | HCL Technologies, Chennai, India | Aug 2022 - Present
+- Developed and maintained backend services using C++ and Python.
+- Wrote shell automation scripts for server maintenance and log management.
+- Implemented a log analysis system using Python to parse and analyze system errors.
+- Managed SQL database schemas and optimizing queries for performance.
+
+EDUCATION
+B.Tech in Computer Science
+Amrita University (2018 - 2022)
+
+PROJECTS
+- Log Analysis System: A Python-based tool to aggregate and analyze server logs for anomaly detection.
+- Automation Scripts: Various bash and Python scripts to automate daily operational tasks.

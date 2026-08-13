@@ -1,0 +1,28 @@
+Karthik Rao
+Email: karthik.rao@email.com
+Phone: +91-21098-76543
+Location: Bangalore, India
+
+OBJECTIVE
+Frontend web developer with 1 year of experience building responsive websites. Interested in exploring data science and analytics roles.
+
+SKILLS
+- HTML, CSS, JavaScript
+- React, Node.js
+- MongoDB
+- Git
+
+EXPERIENCE
+Web Developer | WebSolutions Pvt Ltd, Bangalore, India | Jul 2023 - Present
+- Developed and maintained responsive web applications using React and CSS.
+- Built backend APIs using Node.js and Express.
+- Managed document-based data using MongoDB.
+- Collaborated with designers to implement UI/UX improvements.
+
+EDUCATION
+B.Tech in Mechanical Engineering
+RV College of Engineering, Bangalore (2019 - 2023)
+
+PROJECTS
+- E-commerce Website: A full-stack web application built with MERN stack.
+- Portfolio Site: A personal website showcasing web development projects.

@@ -1,0 +1,26 @@
+Deepa Menon
+Email: deepa.menon@email.com
+Phone: +91-10987-65432
+Location: Kochi, India
+
+SUMMARY
+Recent Mathematics graduate with a strong analytical mindset. Highly motivated to start a career in Data Science. 
+
+SKILLS
+- Basic Python
+- Mathematics
+- Statistics
+- Basic R
+- Problem Solving
+
+EDUCATION
+BSc in Mathematics
+Kerala University (2021 - 2024)
+
+PROJECTS
+- College Statistics Project: Analyzed university grading trends using basic statistical methods and R.
+- Mathematical Modeling: Coursework on applying mathematical concepts to real-world scenarios.
+
+EXTRACURRICULAR
+- Member of the college Mathematics Club.
+- Participated in regional Sudoku competitions.

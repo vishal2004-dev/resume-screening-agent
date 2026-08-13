@@ -1,0 +1,40 @@
+Priya Sharma
+Email: priya.sharma@email.com
+Phone: +91-98765-43210
+Location: Bangalore, India
+
+PROFESSIONAL SUMMARY
+Highly skilled Senior Data Scientist with 6 years of experience in designing and deploying scalable machine learning and deep learning solutions. Proven track record of leveraging AI to drive business value, optimize processes, and deliver innovative products.
+
+SKILLS
+Programming: Python, SQL
+Machine Learning & AI: Machine Learning, Deep Learning, NLP, Computer Vision
+Libraries/Frameworks: TensorFlow, PyTorch, Pandas, NumPy, Scikit-learn
+Cloud & DevOps: AWS, Docker, Kubernetes, Git, Spark
+
+EXPERIENCE
+Senior Data Scientist | Flipkart, Bangalore, India | Jan 2021 - Present
+- Designed and implemented an advanced recommendation engine using PyTorch, resulting in a 15% increase in user engagement.
+- Developed scalable NLP models for automated customer support chatbots, reducing resolution time by 30%.
+- Deployed ML models using Docker and Kubernetes on AWS, establishing efficient MLOps pipelines.
+- Mentored junior data scientists and collaborated closely with product teams.
+
+Data Scientist | Infosys, Bangalore, India | Jun 2018 - Dec 2020
+- Built a real-time fraud detection system using Scikit-learn and Apache Spark, saving the company $2M annually.
+- Processed massive datasets using Pandas and NumPy to extract actionable business insights.
+- Created data pipelines and orchestrated workflows for predictive modeling.
+
+EDUCATION
+M.Tech in Computer Science
+IIT Bombay (2016 - 2018)
+
+B.Tech in Computer Science
+NIT Surathkal (2012 - 2016)
+
+CERTIFICATIONS
+- AWS Certified Machine Learning Specialty
+
+PROJECTS
+- Recommendation Engine: End-to-end development of collaborative filtering models.
+- NLP Chatbot: Sequence-to-sequence modeling for conversational AI.
+- Fraud Detection: Anomaly detection using ensemble trees and deep learning.

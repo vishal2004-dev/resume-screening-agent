@@ -1,0 +1,34 @@
+Ananya Iyer
+Email: ananya.iyer@email.com
+Phone: +91-76543-21098
+Location: Bangalore, India
+
+SUMMARY
+Detail-oriented Data Analyst and Data Scientist with 4 years of experience in statistical analysis, machine learning, and data visualization. Adept at turning raw data into strategic insights.
+
+SKILLS
+Languages: Python, SQL
+Data Science: Machine Learning, Pandas, NumPy, Scikit-learn
+Visualization & Tools: Tableau, Power BI, Excel, Git
+
+EXPERIENCE
+Data Scientist | Accenture, Bangalore, India | Aug 2021 - Present
+- Developed machine learning models for customer segmentation, enhancing targeted marketing campaigns.
+- Built interactive Tableau and Power BI dashboards to track KPIs for senior management.
+- Performed rigorous data cleaning and exploratory data analysis using Pandas and NumPy.
+
+Data Analyst | Wipro, Bangalore, India | Jun 2020 - Jul 2021
+- Implemented sales forecasting models using time-series analysis (ARIMA, Prophet) in Python.
+- Wrote complex SQL queries to extract data from relational databases.
+- Automated weekly reporting using Python scripts and Excel macros.
+
+EDUCATION
+MCA (Master of Computer Applications)
+Bangalore University (2018 - 2020)
+
+BCA (Bachelor of Computer Applications)
+Christ University (2015 - 2018)
+
+PROJECTS
+- Customer Segmentation: K-Means clustering to group customers based on purchasing behavior.
+- Sales Forecasting: Predictive model for quarterly sales projection.

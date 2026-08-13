@@ -1,0 +1,28 @@
+Meera Joshi
+Email: meera.joshi@email.com
+Phone: +91-32109-87654
+Location: Pune, India
+
+SUMMARY
+Dedicated professional with 1 year of experience in business reporting and data entry. Looking for a data analyst or data science position.
+
+SKILLS
+- MS Excel (VLOOKUP, Pivot Tables)
+- Power BI
+- Basic SQL
+- Data Entry
+- MS Office Suite
+
+EXPERIENCE
+MIS Executive | TechStartup Inc, Pune, India | Jun 2023 - Present
+- Maintained company databases and performed daily data entry tasks.
+- Created business reporting dashboards using Power BI.
+- Extracted basic reports using simple SQL queries.
+- Assisted management with Excel-based reporting and data consolidation.
+
+EDUCATION
+BCA (Bachelor of Computer Applications)
+Symbiosis Pune (2020 - 2023)
+
+PROJECTS
+- Business Reporting Dashboard: Designed a Power BI dashboard tracking monthly sales targets and achievements.

@@ -1,0 +1,39 @@
+Rahul Verma
+Email: rahul.verma@email.com
+Phone: +91-87654-32109
+Location: Bangalore, India
+
+OBJECTIVE
+Results-driven Data Scientist with 5 years of industry experience specializing in deep learning, predictive modeling, and cloud architecture. Seeking a Senior Data Scientist role to build impactful ML solutions.
+
+SKILLS
+Languages: Python, SQL, Linux
+Frameworks: PyTorch, Pandas, NumPy, Scikit-learn
+Cloud & Tools: AWS, Docker, Git, MLOps, Tableau
+Specializations: Deep Learning, Predictive Analytics
+
+EXPERIENCE
+Data Scientist | Amazon, Bangalore, India | Mar 2021 - Present
+- Developed a real-time anomaly detection system using PyTorch and AWS services, monitoring millions of transactions per day.
+- Implemented MLOps best practices with Docker, CI/CD pipelines, and model monitoring tools.
+- Visualized business metrics and model performance dashboards using Tableau for executive stakeholders.
+- Optimized deep learning inference, reducing latency by 25%.
+
+Machine Learning Engineer | TCS, Bangalore, India | Jul 2019 - Feb 2021
+- Created customer churn prediction models using Scikit-learn, increasing retention strategies effectiveness by 20%.
+- Extracted and transformed large-scale datasets using SQL and Python.
+- Deployed models as REST APIs using Flask and Docker.
+
+EDUCATION
+M.Tech in Computer Science
+IIIT Bangalore (Pursuing, Expected 2025)
+
+B.Tech in Computer Science
+NIT Trichy (2015 - 2019)
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+
+PROJECTS
+- Real-time Anomaly Detection: Time-series forecasting and anomaly detection on streaming data.
+- Customer Churn Prediction: Classification models to identify at-risk customers.

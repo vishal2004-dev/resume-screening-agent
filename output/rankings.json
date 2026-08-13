@@ -1,0 +1,810 @@
+{
+  "screening_date": "2026-08-13T21:59:35.716785",
+  "total_candidates": 10,
+  "scoring_formula": "(0.50 * semantic + 0.25 * tfidf + 0.15 * skill_match + 0.10 * education_match) * 100",
+  "candidates": [
+    {
+      "filename": "resume_01.txt",
+      "filepath": "sample_data/resumes\\resume_01.txt",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@email.com",
+      "phone": "+91-98765-43210",
+      "skills": [
+        "aws",
+        "aws certified",
+        "computer vision",
+        "deep learning",
+        "docker",
+        "git",
+        "kubernetes",
+        "machine learning",
+        "mlops",
+        "nlp",
+        "numpy",
+        "pandas",
+        "python",
+        "pytorch",
+        "scala",
+        "scikit-learn",
+        "spark",
+        "sql",
+        "tensorflow"
+      ],
+      "education": [
+        {
+          "degree": "m.tech",
+          "field": "Computer Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "me",
+          "field": "Computer Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "ms",
+          "field": "Computer Science",
+          "weight": 0.85
+        },
+        {
+          "degree": "mba",
+          "field": "Computer Science",
+          "weight": 0.85
+        },
+        {
+          "degree": "b.tech",
+          "field": "Computer Science",
+          "weight": 0.8
+        },
+        {
+          "degree": "be",
+          "field": "Computer Science",
+          "weight": 0.8
+        },
+        {
+          "degree": "ba",
+          "field": "Computer Science",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 6.0,
+      "experience_bracket": "5+ years",
+      "certifications": [
+        "AWS Certified"
+      ],
+      "tfidf_score": 0.2934760269238553,
+      "semantic_score": 0.7138603925704956,
+      "skill_match_score": 0.7916666666666666,
+      "education_match_score": 1.0,
+      "final_score": 64.9,
+      "reasoning": "Strong match due to deep learning, docker, numpy, scikit-learn, python, relevant m.tech in Computer Science (5+ years experience). Missing skills: excel, data science, power bi, azure, tableau. Recommended.",
+      "recommendation": "Recommended",
+      "matched_skills": [
+        "deep learning",
+        "docker",
+        "numpy",
+        "scikit-learn",
+        "python",
+        "kubernetes",
+        "tensorflow",
+        "git",
+        "pytorch",
+        "machine learning",
+        "scala",
+        "mlops",
+        "aws certified",
+        "aws",
+        "computer vision",
+        "spark",
+        "sql",
+        "nlp",
+        "pandas"
+      ],
+      "missing_skills": [
+        "excel",
+        "data science",
+        "power bi",
+        "azure",
+        "tableau"
+      ],
+      "rank": 1
+    },
+    {
+      "filename": "resume_02.txt",
+      "filepath": "sample_data/resumes\\resume_02.txt",
+      "name": "Rahul Verma",
+      "email": "rahul.verma@email.com",
+      "phone": "+91-87654-32109",
+      "skills": [
+        "aws",
+        "aws certified",
+        "ci/cd",
+        "deep learning",
+        "docker",
+        "flask",
+        "git",
+        "linux",
+        "machine learning",
+        "mlops",
+        "numpy",
+        "pandas",
+        "python",
+        "pytorch",
+        "scikit-learn",
+        "sql",
+        "tableau"
+      ],
+      "education": [
+        {
+          "degree": "m.tech",
+          "field": "Computer Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "me",
+          "field": "Computer Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "b.tech",
+          "field": "Computer Science",
+          "weight": 0.8
+        },
+        {
+          "degree": "be",
+          "field": "Computer Science",
+          "weight": 0.8
+        },
+        {
+          "degree": "ba",
+          "field": "Computer Science",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 5.0,
+      "experience_bracket": "3-5 years",
+      "certifications": [
+        "AWS Certified"
+      ],
+      "tfidf_score": 0.21542256399795137,
+      "semantic_score": 0.7228744029998779,
+      "skill_match_score": 0.5833333333333334,
+      "education_match_score": 1.0,
+      "final_score": 60.28,
+      "reasoning": "Strong match due to scikit-learn, mlops, deep learning, aws certified, python, relevant m.tech in Computer Science (3-5 years experience). Missing skills: excel, nlp, data science, power bi, computer vision. Recommended.",
+      "recommendation": "Recommended",
+      "matched_skills": [
+        "scikit-learn",
+        "mlops",
+        "deep learning",
+        "aws certified",
+        "python",
+        "aws",
+        "pytorch",
+        "docker",
+        "git",
+        "sql",
+        "numpy",
+        "machine learning",
+        "tableau",
+        "pandas"
+      ],
+      "missing_skills": [
+        "excel",
+        "nlp",
+        "data science",
+        "power bi",
+        "computer vision",
+        "kubernetes",
+        "tensorflow",
+        "azure",
+        "spark",
+        "scala"
+      ],
+      "rank": 2
+    },
+    {
+      "filename": "resume_03.txt",
+      "filepath": "sample_data/resumes\\resume_03.txt",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@email.com",
+      "phone": "+91-76543-21098",
+      "skills": [
+        "data analysis",
+        "data science",
+        "excel",
+        "git",
+        "machine learning",
+        "numpy",
+        "pandas",
+        "power bi",
+        "python",
+        "scikit-learn",
+        "sql",
+        "tableau"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Data Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "mca",
+          "field": "Data Science",
+          "weight": 0.85
+        },
+        {
+          "degree": "be",
+          "field": "Data Science",
+          "weight": 0.8
+        },
+        {
+          "degree": "bca",
+          "field": "Data Science",
+          "weight": 0.7
+        },
+        {
+          "degree": "ba",
+          "field": "Data Science",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 4.0,
+      "experience_bracket": "3-5 years",
+      "certifications": [],
+      "tfidf_score": 0.20753116322626997,
+      "semantic_score": 0.5844368934631348,
+      "skill_match_score": 0.4583333333333333,
+      "education_match_score": 1.0,
+      "final_score": 51.29,
+      "reasoning": "Strong match due to excel, scikit-learn, data science, power bi, python, relevant me in Data Science (3-5 years experience). Missing skills: nlp, mlops, deep learning, aws certified, pytorch. Maybe.",
+      "recommendation": "Maybe",
+      "matched_skills": [
+        "excel",
+        "scikit-learn",
+        "data science",
+        "power bi",
+        "python",
+        "sql",
+        "git",
+        "numpy",
+        "machine learning",
+        "tableau",
+        "pandas"
+      ],
+      "missing_skills": [
+        "nlp",
+        "mlops",
+        "deep learning",
+        "aws certified",
+        "pytorch",
+        "aws",
+        "kubernetes",
+        "tensorflow",
+        "docker",
+        "azure",
+        "computer vision",
+        "spark",
+        "scala"
+      ],
+      "rank": 3
+    },
+    {
+      "filename": "resume_05.txt",
+      "filepath": "sample_data/resumes\\resume_05.txt",
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@email.com",
+      "phone": "+91-54321-09876",
+      "skills": [
+        "data analysis",
+        "excel",
+        "machine learning",
+        "numpy",
+        "pandas",
+        "python",
+        "sql"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Electronics",
+          "weight": 0.9
+        },
+        {
+          "degree": "b.tech",
+          "field": "Electronics",
+          "weight": 0.8
+        },
+        {
+          "degree": "ba",
+          "field": "Electronics",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 2.0,
+      "experience_bracket": "1-3 years",
+      "certifications": [],
+      "tfidf_score": 0.163700094425486,
+      "semantic_score": 0.6333544850349426,
+      "skill_match_score": 0.25,
+      "education_match_score": 1.0,
+      "final_score": 49.51,
+      "reasoning": "Strong match due to excel, python, sql, numpy, machine learning, relevant me in Electronics (1-3 years experience). Missing skills: scikit-learn, nlp, data science, deep learning, mlops. Maybe.",
+      "recommendation": "Maybe",
+      "matched_skills": [
+        "excel",
+        "python",
+        "sql",
+        "numpy",
+        "machine learning",
+        "pandas"
+      ],
+      "missing_skills": [
+        "scikit-learn",
+        "nlp",
+        "data science",
+        "deep learning",
+        "mlops",
+        "aws certified",
+        "power bi",
+        "pytorch",
+        "kubernetes",
+        "tensorflow",
+        "docker",
+        "azure",
+        "git",
+        "aws",
+        "computer vision",
+        "spark",
+        "scala",
+        "tableau"
+      ],
+      "rank": 4
+    },
+    {
+      "filename": "resume_04.txt",
+      "filepath": "sample_data/resumes\\resume_04.txt",
+      "name": "Vikram Patel",
+      "email": "vikram.patel@email.com",
+      "phone": "+91-65432-10987",
+      "skills": [
+        "data science",
+        "flask",
+        "git",
+        "java",
+        "linux",
+        "machine learning",
+        "python",
+        "scikit-learn",
+        "shell",
+        "sql"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Information Technology",
+          "weight": 0.9
+        },
+        {
+          "degree": "ms",
+          "field": "Information Technology",
+          "weight": 0.85
+        },
+        {
+          "degree": "b.e",
+          "field": "Information Technology",
+          "weight": 0.8
+        },
+        {
+          "degree": "ba",
+          "field": "Information Technology",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 3.0,
+      "experience_bracket": "1-3 years",
+      "certifications": [],
+      "tfidf_score": 0.1778847826502665,
+      "semantic_score": 0.6091395020484924,
+      "skill_match_score": 0.25,
+      "education_match_score": 1.0,
+      "final_score": 48.65,
+      "reasoning": "Strong match due to scikit-learn, data science, python, sql, git, relevant me in Information Technology (1-3 years experience). Missing skills: excel, nlp, mlops, deep learning, aws certified. Maybe.",
+      "recommendation": "Maybe",
+      "matched_skills": [
+        "scikit-learn",
+        "data science",
+        "python",
+        "sql",
+        "git",
+        "machine learning"
+      ],
+      "missing_skills": [
+        "excel",
+        "nlp",
+        "mlops",
+        "deep learning",
+        "aws certified",
+        "power bi",
+        "pytorch",
+        "kubernetes",
+        "tensorflow",
+        "docker",
+        "azure",
+        "aws",
+        "numpy",
+        "computer vision",
+        "spark",
+        "scala",
+        "tableau",
+        "pandas"
+      ],
+      "rank": 5
+    },
+    {
+      "filename": "resume_06.txt",
+      "filepath": "sample_data/resumes\\resume_06.txt",
+      "name": "Arjun Nair",
+      "email": "arjun.nair@email.com",
+      "phone": "+91-43210-98765",
+      "skills": [
+        "bash",
+        "data analysis",
+        "data engineering",
+        "data science",
+        "git",
+        "linux",
+        "python",
+        "shell",
+        "sql"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Computer Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "ms",
+          "field": "Computer Science",
+          "weight": 0.85
+        },
+        {
+          "degree": "b.tech",
+          "field": "Computer Science",
+          "weight": 0.8
+        },
+        {
+          "degree": "ba",
+          "field": "Computer Science",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 4.0,
+      "experience_bracket": "3-5 years",
+      "certifications": [],
+      "tfidf_score": 0.08293301842761065,
+      "semantic_score": 0.49418243765830994,
+      "skill_match_score": 0.16666666666666666,
+      "education_match_score": 1.0,
+      "final_score": 39.28,
+      "reasoning": "Strong match due to git, python, data science, sql, relevant me in Computer Science (3-5 years experience). Missing skills: excel, deep learning, docker, azure, numpy. Not Recommended.",
+      "recommendation": "Not Recommended",
+      "matched_skills": [
+        "git",
+        "python",
+        "data science",
+        "sql"
+      ],
+      "missing_skills": [
+        "excel",
+        "deep learning",
+        "docker",
+        "azure",
+        "numpy",
+        "scikit-learn",
+        "power bi",
+        "kubernetes",
+        "tensorflow",
+        "pytorch",
+        "machine learning",
+        "scala",
+        "tableau",
+        "mlops",
+        "aws certified",
+        "aws",
+        "computer vision",
+        "spark",
+        "nlp",
+        "pandas"
+      ],
+      "rank": 6
+    },
+    {
+      "filename": "resume_07.txt",
+      "filepath": "sample_data/resumes\\resume_07.txt",
+      "name": "Meera Joshi",
+      "email": "meera.joshi@email.com",
+      "phone": "+91-32109-87654",
+      "skills": [
+        "data science",
+        "excel",
+        "power bi",
+        "sql"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Data Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "ms",
+          "field": "Data Science",
+          "weight": 0.85
+        },
+        {
+          "degree": "bca",
+          "field": "Data Science",
+          "weight": 0.7
+        },
+        {
+          "degree": "ba",
+          "field": "Data Science",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 1.0,
+      "experience_bracket": "0-1 years",
+      "certifications": [],
+      "tfidf_score": 0.09404151812641595,
+      "semantic_score": 0.4608411490917206,
+      "skill_match_score": 0.16666666666666666,
+      "education_match_score": 1.0,
+      "final_score": 37.89,
+      "reasoning": "Strong match due to excel, power bi, data science, sql, relevant me in Data Science (0-1 years experience). Missing skills: deep learning, pytorch, azure, docker, numpy. Not Recommended.",
+      "recommendation": "Not Recommended",
+      "matched_skills": [
+        "excel",
+        "power bi",
+        "data science",
+        "sql"
+      ],
+      "missing_skills": [
+        "deep learning",
+        "pytorch",
+        "azure",
+        "docker",
+        "numpy",
+        "machine learning",
+        "scala",
+        "tableau",
+        "scikit-learn",
+        "mlops",
+        "aws certified",
+        "python",
+        "kubernetes",
+        "tensorflow",
+        "aws",
+        "git",
+        "computer vision",
+        "spark",
+        "nlp",
+        "pandas"
+      ],
+      "rank": 7
+    },
+    {
+      "filename": "resume_08.txt",
+      "filepath": "sample_data/resumes\\resume_08.txt",
+      "name": "Karthik Rao",
+      "email": "karthik.rao@email.com",
+      "phone": "+91-21098-76543",
+      "skills": [
+        "data science",
+        "git",
+        "java",
+        "javascript",
+        "mongodb",
+        "node.js",
+        "react"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Data Science",
+          "weight": 0.9
+        },
+        {
+          "degree": "b.tech",
+          "field": "Data Science",
+          "weight": 0.8
+        },
+        {
+          "degree": "ba",
+          "field": "Data Science",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 1.0,
+      "experience_bracket": "0-1 years",
+      "certifications": [],
+      "tfidf_score": 0.05278572334657797,
+      "semantic_score": 0.39034849405288696,
+      "skill_match_score": 0.08333333333333333,
+      "education_match_score": 1.0,
+      "final_score": 32.09,
+      "reasoning": "Strong match due to git, data science, relevant me in Data Science (0-1 years experience). Missing skills: excel, deep learning, docker, azure, numpy. Not Recommended.",
+      "recommendation": "Not Recommended",
+      "matched_skills": [
+        "git",
+        "data science"
+      ],
+      "missing_skills": [
+        "excel",
+        "deep learning",
+        "docker",
+        "azure",
+        "numpy",
+        "scikit-learn",
+        "power bi",
+        "python",
+        "kubernetes",
+        "tensorflow",
+        "pytorch",
+        "machine learning",
+        "scala",
+        "tableau",
+        "mlops",
+        "aws certified",
+        "aws",
+        "computer vision",
+        "spark",
+        "sql",
+        "nlp",
+        "pandas"
+      ],
+      "rank": 8
+    },
+    {
+      "filename": "resume_09.txt",
+      "filepath": "sample_data/resumes\\resume_09.txt",
+      "name": "Deepa Menon",
+      "email": "deepa.menon@email.com",
+      "phone": "+91-10987-65432",
+      "skills": [
+        "data science",
+        "python",
+        "r"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Mathematics",
+          "weight": 0.9
+        },
+        {
+          "degree": "be",
+          "field": "Mathematics",
+          "weight": 0.8
+        },
+        {
+          "degree": "bsc",
+          "field": "Mathematics",
+          "weight": 0.7
+        },
+        {
+          "degree": "ba",
+          "field": "Mathematics",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 3.0,
+      "experience_bracket": "1-3 years",
+      "certifications": [],
+      "tfidf_score": 0.05522054601335887,
+      "semantic_score": 0.3054701089859009,
+      "skill_match_score": 0.08333333333333333,
+      "education_match_score": 1.0,
+      "final_score": 27.9,
+      "reasoning": "Strong match due to python, data science, relevant me in Mathematics (1-3 years experience). Missing skills: excel, deep learning, pytorch, azure, docker. Not Recommended.",
+      "recommendation": "Not Recommended",
+      "matched_skills": [
+        "python",
+        "data science"
+      ],
+      "missing_skills": [
+        "excel",
+        "deep learning",
+        "pytorch",
+        "azure",
+        "docker",
+        "numpy",
+        "machine learning",
+        "scala",
+        "tableau",
+        "scikit-learn",
+        "mlops",
+        "aws certified",
+        "power bi",
+        "kubernetes",
+        "tensorflow",
+        "aws",
+        "git",
+        "computer vision",
+        "spark",
+        "sql",
+        "nlp",
+        "pandas"
+      ],
+      "rank": 9
+    },
+    {
+      "filename": "resume_10.txt",
+      "filepath": "sample_data/resumes\\resume_10.txt",
+      "name": "Rohan Gupta",
+      "email": "rohan.gupta@email.com",
+      "phone": "+91-09876-54321",
+      "skills": [
+        "excel"
+      ],
+      "education": [
+        {
+          "degree": "me",
+          "field": "Unknown",
+          "weight": 0.9
+        },
+        {
+          "degree": "ms",
+          "field": "Unknown",
+          "weight": 0.85
+        },
+        {
+          "degree": "ba",
+          "field": "Unknown",
+          "weight": 0.5
+        }
+      ],
+      "experience_years": 3.0,
+      "experience_bracket": "1-3 years",
+      "certifications": [],
+      "tfidf_score": 0.031247814422164753,
+      "semantic_score": 0.20505578815937042,
+      "skill_match_score": 0.041666666666666664,
+      "education_match_score": 0.9,
+      "final_score": 20.66,
+      "reasoning": "Strong match due to excel, relevant me in Unknown (1-3 years experience). Missing skills: deep learning, pytorch, azure, docker, numpy. Not Recommended.",
+      "recommendation": "Not Recommended",
+      "matched_skills": [
+        "excel"
+      ],
+      "missing_skills": [
+        "deep learning",
+        "pytorch",
+        "azure",
+        "docker",
+        "numpy",
+        "machine learning",
+        "scala",
+        "tableau",
+        "scikit-learn",
+        "data science",
+        "mlops",
+        "aws certified",
+        "power bi",
+        "python",
+        "kubernetes",
+        "tensorflow",
+        "aws",
+        "git",
+        "computer vision",
+        "spark",
+        "sql",
+        "nlp",
+        "pandas"
+      ],
+      "rank": 10
+    }
+  ]
+}

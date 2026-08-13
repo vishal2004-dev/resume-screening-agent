@@ -1,0 +1,31 @@
+Vikram Patel
+Email: vikram.patel@email.com
+Phone: +91-65432-10987
+Location: Pune, India
+
+OBJECTIVE
+Software Engineer with 3 years of experience transitioning into Data Science. Strong programming background with practical experience in building machine learning models and data pipelines.
+
+SKILLS
+Programming: Java, Python, SQL, Shell Scripting
+Machine Learning: Scikit-learn, Regression, Classification
+Tools & Tech: Git, Linux, Flask, REST APIs
+
+EXPERIENCE
+Software Engineer (Data) | Tech Mahindra, Pune, India | Feb 2022 - Present
+- Automated data extraction pipelines using Python and SQL, reducing manual effort by 40 hours/month.
+- Built and deployed a sentiment analysis tool using Scikit-learn and Flask.
+- Collaborated with frontend teams to integrate REST APIs serving machine learning predictions.
+
+Junior Developer | Cognizant, Pune, India | Aug 2021 - Jan 2022
+- Maintained backend Java applications and optimized database SQL queries.
+- Assisted in migrating legacy data systems to modern infrastructure.
+- Used Git and Linux daily for version control and deployment.
+
+EDUCATION
+B.E. in Information Technology
+VIT Pune (2017 - 2021)
+
+PROJECTS
+- Sentiment Analysis Tool: Built a Naive Bayes classifier to analyze customer reviews and deployed it via Flask API.
+- Data Pipeline Automation: Python scripts to ETL data from various sources into a central SQL database.
